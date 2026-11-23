@@ -12,12 +12,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-class PRP_Reminder {
+class Pickrefo_Reminder {
 
-	const HOOK      = 'prp_check';
+	const HOOK      = 'pickrefo_check';
 	const GROUP     = 'pickup-reminder-for-packeta';
-	const META      = '_prp_reminded';
-	const META_TEST = '_prp_reminded_test';
+	const META      = '_pickrefo_reminded';
+	const META_TEST = '_pickrefo_reminded_test';
 	const READY     = 'ready for pickup';
 
 	/** E-mails go out only between these hours (site time), never at night. */
@@ -130,12 +130,12 @@ class PRP_Reminder {
 		if ( ! $force && ! self::in_send_window( $now, $tz ) ) {
 			return $result;
 		}
-		$target = self::target_date( $now, PRP_Settings::days(), $tz );
-		$live   = PRP_Settings::is_live();
+		$target = self::target_date( $now, Pickrefo_Settings::days(), $tz );
+		$live   = Pickrefo_Settings::is_live();
 		$key    = $live ? self::META : self::META_TEST;
 		$mailer = WC()->mailer();
 		$emails = $mailer->get_emails();
-		$email  = $emails['PRP_Email'] ?? null;
+		$email  = $emails['Pickrefo_Email'] ?? null;
 		if ( ! $email ) {
 			return $result;
 		}
@@ -146,11 +146,11 @@ class PRP_Reminder {
 			if ( ! $order instanceof WC_Order ) {
 				continue;
 			}
-			if ( ! self::is_due( $row, $target, $order->get_payment_method(), $order->get_status(), PRP_Settings::only_cod(), (string) $order->get_meta( $key ) ) ) {
+			if ( ! self::is_due( $row, $target, $order->get_payment_method(), $order->get_status(), Pickrefo_Settings::only_cod(), (string) $order->get_meta( $key ) ) ) {
 				continue;
 			}
 			++$result['due'];
-			$sent = $email->trigger( $order, $row, $live ? '' : (string) PRP_Settings::get( 'test_email' ) );
+			$sent = $email->trigger( $order, $row, $live ? '' : (string) Pickrefo_Settings::get( 'test_email' ) );
 			if ( ! $sent ) {
 				continue;
 			}
@@ -169,7 +169,7 @@ class PRP_Reminder {
 				);
 			}
 		}
-		update_option( 'prp_last_run', array( 'time' => $now, 'target' => $target ) + $result, false );
+		update_option( 'pickrefo_last_run', array( 'time' => $now, 'target' => $target ) + $result, false );
 		return $result;
 	}
 

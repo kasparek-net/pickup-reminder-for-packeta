@@ -9,9 +9,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-class PRP_Settings {
+class Pickrefo_Settings {
 
-	const OPTION = 'prp_settings';
+	const OPTION = 'pickrefo_settings';
 
 	public static function defaults() {
 		return array(
@@ -42,20 +42,6 @@ class PRP_Settings {
 
 	public static function only_cod() {
 		return 'yes' === self::get( 'only_cod' );
-	}
-
-	/**
-	 * Bundled translation for a locale: Czech on Czech sites and on English sites (often
-	 * just the untouched WordPress default), Slovak on Slovak sites, none elsewhere (the
-	 * language pack or English is used). Filter `prp_translation` to override.
-	 */
-	public static function translation_for( $locale ) {
-		$map = array(
-			'cs' => 'cs_CZ',
-			'en' => 'cs_CZ',
-			'sk' => 'sk_SK',
-		);
-		return $map[ substr( (string) $locale, 0, 2 ) ] ?? '';
 	}
 
 	public static function sanitize( array $in ) {

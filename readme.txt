@@ -4,7 +4,7 @@ Tags: packeta, zasilkovna, woocommerce, cash on delivery, reminder
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -19,9 +19,9 @@ Unpicked cash-on-delivery parcels cost the shop postage twice and bring no money
 * **Which parcels** – cash on delivery only (default) or all parcels at pickup points.
 * **Once per storage date** – if you extend the storage in Packeta, the customer is reminded again for the new date, never twice for the same one.
 * **Test mode first** – reminders go only to your address until you switch to live.
-* **Standard WooCommerce e-mail** – subject, heading and text are edited in WooCommerce → Settings → Emails, the e-mail uses your store's e-mail design and sender name. Templates can be overridden in the theme (`woocommerce/emails/prp-pickup-reminder.php`).
+* **Standard WooCommerce e-mail** – subject, heading and text are edited in WooCommerce → Settings → Emails, the e-mail uses your store's e-mail design and sender name. Templates can be overridden in the theme (`woocommerce/emails/pickrefo-pickup-reminder.php`).
 * **Overview** – WooCommerce → Pickup reminder lists parcels waiting at a pickup point and whether the reminder was sent.
-* **Czech first** – Czech on Czech and English sites, Slovak on Slovak sites (both bundled). Other languages use their language pack or English. The `prp_translation` filter forces a language.
+* **Translations** – via translate.wordpress.org (Czech and Slovak are in progress).
 
 == Installation ==
 
@@ -41,7 +41,7 @@ It only adds an order note and a hidden meta field after sending the reminder.
 
 = Which language is the plugin in? =
 
-Czech on Czech sites and on sites left in the default English, Slovak on Slovak sites. Sites in other languages get their translation from translate.wordpress.org, or English. To force a language, return `cs_CZ`, `sk_SK` or an empty string (no bundled translation) from the `prp_translation` filter.
+The site language, using translations from translate.wordpress.org; English where a translation is missing.
 
 = Will the customer get the e-mail more than once? =
 
@@ -55,8 +55,12 @@ Once per storage date. Only if the storage at the pickup point is extended does 
 
 == Changelog ==
 
+= 1.0.3 =
+* Unique pickrefo prefix for all classes, constants, options, hooks and meta keys.
+* Translations come from translate.wordpress.org instead of being bundled.
+
 = 1.0.2 =
-* Czech on Czech and English sites, Slovak on Slovak sites, other languages use their language pack or English. The `prp_translation` filter forces a language.
+* Czech on Czech and English sites, Slovak on Slovak sites.
 
 = 1.0.1 =
 * Czech everywhere.

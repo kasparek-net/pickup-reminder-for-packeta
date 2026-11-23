@@ -8,6 +8,4 @@
 /.nahledy
 /README.md
 /tests
-/languages/build.py
-/languages/*.po
-/languages/.claude
+/languages

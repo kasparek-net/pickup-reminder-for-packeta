@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-class PRP_Email extends WC_Email {
+class Pickrefo_Email extends WC_Email {
 
 	/** @var array Row from packetery_order. */
 	public $parcel = array();
@@ -18,13 +18,13 @@ class PRP_Email extends WC_Email {
 	public $test_recipient = '';
 
 	public function __construct() {
-		$this->id             = 'prp_pickup_reminder';
+		$this->id             = 'pickrefo_pickup_reminder';
 		$this->customer_email = true;
 		$this->title          = __( 'Pickup reminder (Packeta)', 'pickup-reminder-for-packeta' );
 		$this->description    = __( 'Sent to the customer before the last day their Packeta parcel can be picked up at the pickup point. When and to whom is set in WooCommerce → Pickup reminder.', 'pickup-reminder-for-packeta' );
-		$this->template_html  = 'emails/prp-pickup-reminder.php';
-		$this->template_plain = 'emails/plain/prp-pickup-reminder.php';
-		$this->template_base  = PRP_PLUGIN_PATH . 'templates/';
+		$this->template_html  = 'emails/pickrefo-pickup-reminder.php';
+		$this->template_plain = 'emails/plain/pickrefo-pickup-reminder.php';
+		$this->template_base  = PICKREFO_PLUGIN_PATH . 'templates/';
 		$this->placeholders   = array(
 			'{order_number}' => '',
 			'{first_name}'   => '',
@@ -69,7 +69,7 @@ class PRP_Email extends WC_Email {
 
 		$this->placeholders['{order_number}'] = $order->get_order_number();
 		$this->placeholders['{first_name}']   = $order->get_billing_first_name();
-		$this->placeholders['{stored_until}'] = PRP_Reminder::format_date( $this->parcel['stored_until'] ?? '' );
+		$this->placeholders['{stored_until}'] = Pickrefo_Reminder::format_date( $this->parcel['stored_until'] ?? '' );
 		$this->placeholders['{pickup_point}'] = (string) ( $this->parcel['point_name'] ?? '' );
 
 		$sent = false;

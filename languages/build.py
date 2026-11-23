@@ -1,5 +1,5 @@
-# Builds Czech and Slovak .po from the POT. Run: python3 languages/build.py
-# then: wp i18n make-mo languages && wp i18n make-php languages
+# Builds Czech and Slovak .po from the POT for import into translate.wordpress.org.
+# Run: python3 languages/build.py (translations are not bundled in the release).
 import re, os
 D = os.path.dirname(os.path.abspath(__file__))
 POT = os.path.join(D, 'pickup-reminder-for-packeta.pot')
@@ -10,6 +10,7 @@ T = {
  'https://wp.kasparek.app/': ('https://wp.kasparek.app/', 'https://wp.kasparek.app/'),
  'Jakub Kašpárek': ('Jakub Kašpárek', 'Jakub Kašpárek'),
  'https://github.com/kasparek-net': ('https://github.com/kasparek-net', 'https://github.com/kasparek-net'),
+ 'https://github.com/kasparek-net/pickup-reminder-for-packeta': ('https://github.com/kasparek-net/pickup-reminder-for-packeta', 'https://github.com/kasparek-net/pickup-reminder-for-packeta'),
  'E-mails customers before the last day their Packeta (Zásilkovna) parcel can be picked up, so fewer cash-on-delivery parcels come back. Uses the parcel status and storage date synced by the official Packeta plugin.':
   ('Pošle zákaznici e-mail před posledním dnem, kdy si může vyzvednout zásilku ze Zásilkovny, takže se vrací méně dobírek. Stav zásilky a úložní dobu bere z oficiálního pluginu Zásilkovny.',
    'Pošle zákazníčke e-mail pred posledným dňom, keď si môže vyzdvihnúť zásielku z Packety, takže sa vracia menej dobierok. Stav zásielky a úložnú dobu berie z oficiálneho pluginu Packeta.'),

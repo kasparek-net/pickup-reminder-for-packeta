@@ -14,8 +14,8 @@ msgstr "Připomínka vyzvednutí pro Zásilkovnu"
 
 #. Plugin URI of the plugin
 #: pickup-reminder-for-packeta.php
-msgid "https://wp.kasparek.app/"
-msgstr "https://wp.kasparek.app/"
+msgid "https://github.com/kasparek-net/pickup-reminder-for-packeta"
+msgstr "https://github.com/kasparek-net/pickup-reminder-for-packeta"
 
 #. Description of the plugin
 #: pickup-reminder-for-packeta.php
@@ -32,28 +32,28 @@ msgstr "Jakub Kašpárek"
 msgid "https://github.com/kasparek-net"
 msgstr "https://github.com/kasparek-net"
 
-#: includes/class-prp-admin.php:27
-#: includes/class-prp-admin.php:107
+#: includes/class-pickrefo-admin.php:27
+#: includes/class-pickrefo-admin.php:115
 msgid "Pickup reminder"
 msgstr "Připomínka vyzvednutí"
 
-#: includes/class-prp-admin.php:32
-#: includes/class-prp-admin.php:65
+#: includes/class-pickrefo-admin.php:40
+#: includes/class-pickrefo-admin.php:73
 msgid "You are not allowed to do this."
 msgstr "K tomu nemáte oprávnění."
 
-#: includes/class-prp-admin.php:76
+#: includes/class-pickrefo-admin.php:84
 msgid "Settings saved."
 msgstr "Nastavení uloženo."
 
 #. translators: 1: sent, 2: due
-#: includes/class-prp-admin.php:82
+#: includes/class-pickrefo-admin.php:90
 #, php-format
 msgid "Sent %1$d of %2$d reminders. Check that the e-mail is enabled in WooCommerce → Settings → Emails."
 msgstr "Odesláno %1$d z %2$d připomínek. Zkontrolujte, že je e-mail zapnutý ve WooCommerce → Nastavení → E-maily."
 
 #. translators: %d: number of e-mails
-#: includes/class-prp-admin.php:86
+#: includes/class-pickrefo-admin.php:94
 #, php-format
 msgid "Check done, %d reminder sent."
 msgid_plural "Check done, %d reminders sent."
@@ -61,251 +61,251 @@ msgstr[0] "Kontrola hotová, odeslána %d připomínka."
 msgstr[1] "Kontrola hotová, odeslány %d připomínky."
 msgstr[2] "Kontrola hotová, odesláno %d připomínek."
 
-#: includes/class-prp-admin.php:109
+#: includes/class-pickrefo-admin.php:117
 msgid "Customers get an e-mail before the last day their Packeta parcel can be picked up, so fewer parcels are sent back. Parcel status and the storage date come from the official Packeta plugin."
 msgstr "Zákaznice dostane e-mail před posledním dnem, kdy si může zásilku ze Zásilkovny vyzvednout, takže se méně zásilek vrací zpět. Stav zásilky i úložní dobu bere plugin z oficiálního pluginu Zásilkovny."
 
-#: includes/class-prp-admin.php:112
+#: includes/class-pickrefo-admin.php:120
 msgid "The Packeta plugin table was not found. Install and set up the official Packeta plugin including packet status synchronization."
 msgstr "Nenašla se tabulka pluginu Zásilkovny. Nainstalujte a nastavte oficiální plugin Zásilkovny včetně synchronizace stavů zásilek."
 
-#: includes/class-prp-admin.php:115
+#: includes/class-pickrefo-admin.php:123
 msgid "The reminder e-mail is turned off, customers get nothing. Turn it on below."
 msgstr "E-mail s připomínkou je vypnutý, zákaznice nedostanou nic. Zapněte ho níže."
 
-#: includes/class-prp-admin.php:120
+#: includes/class-pickrefo-admin.php:128
 msgid "Live"
 msgstr "Ostrý provoz"
 
-#: includes/class-prp-admin.php:120
+#: includes/class-pickrefo-admin.php:128
 msgid "Test mode"
 msgstr "Testovací režim"
 
-#: includes/class-prp-admin.php:121
+#: includes/class-pickrefo-admin.php:129
 msgid "Reminders go to customers."
 msgstr "Připomínky chodí zákaznicím."
 
 #. translators: %s: e-mail
-#: includes/class-prp-admin.php:121
+#: includes/class-pickrefo-admin.php:129
 #, php-format
 msgid "Reminders go only to %s, customers get nothing."
 msgstr "Připomínky chodí jen na %s, zákaznicím nic."
 
-#: includes/class-prp-admin.php:125
+#: includes/class-pickrefo-admin.php:133
 msgid "parcels waiting at a pickup point"
 msgstr "zásilek čeká na výdejním místě"
 
-#: includes/class-prp-admin.php:130
+#: includes/class-pickrefo-admin.php:138
 msgid "last check (runs every hour, e-mails 8:00–20:00)"
 msgstr "poslední kontrola (běží každou hodinu, e-maily 8:00–20:00)"
 
-#: includes/class-prp-admin.php:135
+#: includes/class-pickrefo-admin.php:143
 msgid "Check now"
 msgstr "Zkontrolovat teď"
 
-#: includes/class-prp-admin.php:140
-#: pickup-reminder-for-packeta.php:77
+#: includes/class-pickrefo-admin.php:148
+#: pickup-reminder-for-packeta.php:58
 msgid "Settings"
 msgstr "Nastavení"
 
-#: includes/class-prp-admin.php:146
+#: includes/class-pickrefo-admin.php:154
 msgid "Mode"
 msgstr "Režim"
 
-#: includes/class-prp-admin.php:148
+#: includes/class-pickrefo-admin.php:156
 msgid "Test – send reminders only to this address:"
 msgstr "Testovací – připomínky posílat jen na tuto adresu:"
 
-#: includes/class-prp-admin.php:150
+#: includes/class-pickrefo-admin.php:158
 msgid "Live – send reminders to customers"
 msgstr "Ostrý – připomínky posílat zákaznicím"
 
-#: includes/class-prp-admin.php:154
+#: includes/class-pickrefo-admin.php:162
 msgid "When"
 msgstr "Kdy"
 
-#: includes/class-prp-admin.php:159
+#: includes/class-pickrefo-admin.php:167
 msgid "on the last day of storage"
 msgstr "v poslední den úložní doby"
 
-#: includes/class-prp-admin.php:160
+#: includes/class-pickrefo-admin.php:168
 msgid "1 day before the last day"
 msgstr "1 den před posledním dnem"
 
-#: includes/class-prp-admin.php:161
+#: includes/class-pickrefo-admin.php:169
 msgid "2 days before the last day"
 msgstr "2 dny před posledním dnem"
 
-#: includes/class-prp-admin.php:162
+#: includes/class-pickrefo-admin.php:170
 msgid "3 days before the last day"
 msgstr "3 dny před posledním dnem"
 
-#: includes/class-prp-admin.php:172
+#: includes/class-pickrefo-admin.php:180
 msgid "Which parcels"
 msgstr "Které zásilky"
 
-#: includes/class-prp-admin.php:173
+#: includes/class-pickrefo-admin.php:181
 msgid "Cash on delivery only (unpaid parcels cost you return postage)"
 msgstr "Jen dobírky (nezaplacená vrácená zásilka vás stojí poštovné)"
 
-#: includes/class-prp-admin.php:176
+#: includes/class-pickrefo-admin.php:184
 msgid "E-mail"
 msgstr "E-mail"
 
-#: includes/class-prp-admin.php:177
+#: includes/class-pickrefo-admin.php:185
 msgid "Send the reminder e-mail"
 msgstr "Posílat e-mail s připomínkou"
 
-#: includes/class-prp-admin.php:180
+#: includes/class-pickrefo-admin.php:188
 msgid "Subject"
 msgstr "Předmět"
 
-#: includes/class-prp-admin.php:184
+#: includes/class-pickrefo-admin.php:192
 msgid "Heading"
 msgstr "Nadpis"
 
-#: includes/class-prp-admin.php:188
-#: includes/class-prp-email.php:122
+#: includes/class-pickrefo-admin.php:196
+#: includes/class-pickrefo-email.php:122
 msgid "Text"
 msgstr "Text"
 
-#: includes/class-prp-admin.php:192
+#: includes/class-pickrefo-admin.php:200
 msgid "Closing text"
 msgstr "Text na konec"
 
 #. translators: %s: list of placeholders
-#: includes/class-prp-admin.php:198
+#: includes/class-pickrefo-admin.php:206
 #, php-format
 msgid "Below the text the e-mail shows the pickup deadline, pickup point, amount to pay and parcel number, then the order summary. You can use: %s"
 msgstr "Pod textem e-mail ukáže, do kdy si zásilku vyzvednout, výdejní místo, částku k zaplacení a číslo zásilky, potom rekapitulaci objednávky. Můžete použít: %s"
 
-#: includes/class-prp-admin.php:204
+#: includes/class-pickrefo-admin.php:212
 msgid "Save settings"
 msgstr "Uložit nastavení"
 
-#: includes/class-prp-admin.php:207
+#: includes/class-pickrefo-admin.php:215
 msgid "Parcels waiting at a pickup point"
 msgstr "Zásilky na výdejním místě"
 
-#: includes/class-prp-admin.php:209
+#: includes/class-pickrefo-admin.php:217
 msgid "No parcel is waiting for pickup right now."
 msgstr "Teď na vyzvednutí nečeká žádná zásilka."
 
-#: includes/class-prp-admin.php:213
+#: includes/class-pickrefo-admin.php:221
 msgid "Order"
 msgstr "Objednávka"
 
-#: includes/class-prp-admin.php:214
+#: includes/class-pickrefo-admin.php:222
 msgid "Stored until"
 msgstr "Uloženo do"
 
-#: includes/class-prp-admin.php:215
+#: includes/class-pickrefo-admin.php:223
 msgid "Cash on delivery"
 msgstr "Dobírka"
 
-#: includes/class-prp-admin.php:216
-#: templates/emails/plain/prp-pickup-reminder.php:29
-#: templates/emails/prp-pickup-reminder.php:39
+#: includes/class-pickrefo-admin.php:224
+#: templates/emails/pickrefo-pickup-reminder.php:39
+#: templates/emails/plain/pickrefo-pickup-reminder.php:29
 msgid "Pickup point"
 msgstr "Výdejní místo"
 
-#: includes/class-prp-admin.php:217
+#: includes/class-pickrefo-admin.php:225
 msgid "Reminder"
 msgstr "Připomínka"
 
-#: includes/class-prp-admin.php:229
+#: includes/class-pickrefo-admin.php:237
 msgid "sent"
 msgstr "odeslána"
 
-#: includes/class-prp-admin.php:229
+#: includes/class-pickrefo-admin.php:237
 msgid "test sent"
 msgstr "odeslán test"
 
-#: includes/class-prp-admin.php:231
+#: includes/class-pickrefo-admin.php:239
 msgid "not sent (order cancelled)"
 msgstr "neposílá se (objednávka zrušena)"
 
-#: includes/class-prp-admin.php:233
+#: includes/class-pickrefo-admin.php:241
 msgid "not sent (paid)"
 msgstr "neposílá se (zaplaceno)"
 
-#: includes/class-prp-admin.php:235
+#: includes/class-pickrefo-admin.php:243
 msgid "not sent (storage date passed)"
 msgstr "neposílá se (termín už minul)"
 
-#: includes/class-prp-admin.php:237
+#: includes/class-pickrefo-admin.php:245
 msgid "today"
 msgstr "dnes"
 
-#: includes/class-prp-admin.php:239
+#: includes/class-pickrefo-admin.php:247
 msgid "planned"
 msgstr "naplánováno"
 
-#: includes/class-prp-admin.php:245
+#: includes/class-pickrefo-admin.php:253
 msgid "yes"
 msgstr "ano"
 
-#: includes/class-prp-admin.php:245
+#: includes/class-pickrefo-admin.php:253
 msgid "no"
 msgstr "ne"
 
-#: includes/class-prp-email.php:23
+#: includes/class-pickrefo-email.php:23
 msgid "Pickup reminder (Packeta)"
 msgstr "Připomínka vyzvednutí (Zásilkovna)"
 
-#: includes/class-prp-email.php:24
+#: includes/class-pickrefo-email.php:24
 msgid "Sent to the customer before the last day their Packeta parcel can be picked up at the pickup point. When and to whom is set in WooCommerce → Pickup reminder."
 msgstr "Posílá se zákaznici před posledním dnem, kdy si může zásilku ze Zásilkovny vyzvednout na výdejním místě. Kdy a komu se nastavuje ve WooCommerce → Připomínka vyzvednutí."
 
-#: includes/class-prp-email.php:38
+#: includes/class-pickrefo-email.php:38
 msgid "Your parcel is waiting – pick it up by {stored_until}"
 msgstr "Zásilka na vás čeká – vyzvedněte si ji do {stored_until}"
 
-#: includes/class-prp-email.php:42
+#: includes/class-pickrefo-email.php:42
 msgid "Your parcel is waiting for you"
 msgstr "Zásilka na vás čeká"
 
-#: includes/class-prp-email.php:46
+#: includes/class-pickrefo-email.php:46
 msgid "Hello, your parcel for order {order_number} is waiting for you at the pickup point. You can pick it up until {stored_until}; after that it will be sent back to us."
 msgstr "Dobrý den, zásilka s vaší objednávkou {order_number} na vás čeká na výdejním místě. Vyzvednout si ji můžete do {stored_until}, potom se vrací zpět k nám."
 
-#: includes/class-prp-email.php:50
+#: includes/class-pickrefo-email.php:50
 msgid "Thank you for picking it up in time."
 msgstr "Děkujeme, že si ji vyzvednete včas."
 
 #. translators: 1: customer e-mail, 2: original subject
-#: includes/class-prp-email.php:80
+#: includes/class-pickrefo-email.php:80
 #, php-format
 msgid "[Test for %1$s] %2$s"
 msgstr "[Test pro %1$s] %2$s"
 
 #. translators: %s: list of placeholders
-#: includes/class-prp-email.php:127
+#: includes/class-pickrefo-email.php:127
 #, php-format
 msgid "Text above the parcel details. Available placeholders: %s"
 msgstr "Text nad údaji o zásilce. Můžete použít: %s"
 
 #. translators: %s: last day of pickup storage
-#: includes/class-prp-reminder.php:166
+#: includes/class-pickrefo-reminder.php:166
 #, php-format
 msgid "Pickup reminder sent to the customer (parcel stored until %s)."
 msgstr "Zákaznici odeslána připomínka vyzvednutí (zásilka uložena do %s)."
 
-#: templates/emails/plain/prp-pickup-reminder.php:28
-#: templates/emails/prp-pickup-reminder.php:35
+#: templates/emails/pickrefo-pickup-reminder.php:35
+#: templates/emails/plain/pickrefo-pickup-reminder.php:28
 msgid "Pick up by"
 msgstr "Vyzvedněte do"
 
-#: templates/emails/plain/prp-pickup-reminder.php:31
-#: templates/emails/prp-pickup-reminder.php:52
+#: templates/emails/pickrefo-pickup-reminder.php:46
+msgid "Opening hours and map"
+msgstr "Otevírací doba a mapa"
+
+#: templates/emails/pickrefo-pickup-reminder.php:52
+#: templates/emails/plain/pickrefo-pickup-reminder.php:31
 msgid "To pay on pickup"
 msgstr "Zaplatíte při převzetí"
 
-#: templates/emails/plain/prp-pickup-reminder.php:33
-#: templates/emails/prp-pickup-reminder.php:57
+#: templates/emails/pickrefo-pickup-reminder.php:57
+#: templates/emails/plain/pickrefo-pickup-reminder.php:33
 msgid "Parcel number"
 msgstr "Číslo zásilky"
-
-#: templates/emails/prp-pickup-reminder.php:46
-msgid "Opening hours and map"
-msgstr "Otevírací doba a mapa"
