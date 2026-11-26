@@ -315,3 +315,9 @@ msgstr ""
 #: templates/emails/plain/pickrefo-pickup-reminder.php:33
 msgid "Parcel number"
 msgstr ""
+
+msgid "The courier stored the parcel at a pickup point near your address."
+msgstr ""
+
+msgid "See where in parcel tracking"
+msgstr ""

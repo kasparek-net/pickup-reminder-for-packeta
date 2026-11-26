@@ -38,6 +38,10 @@ echo wp_kses_post( wpautop( wptexturize( $intro ) ) );
 	<tr>
 		<th scope="row" style="text-align:left"><?php esc_html_e( 'Pickup point', 'pickup-reminder-for-packeta' ); ?></th>
 		<td>
+			<?php if ( '' === trim( (string) ( $parcel['point_name'] ?? '' ) ) && '' === $pickrefo_address ) : ?>
+				<?php esc_html_e( 'The courier stored the parcel at a pickup point near your address.', 'pickup-reminder-for-packeta' ); ?>
+				<br><a href="<?php echo esc_url( Pickrefo_Reminder::tracking_url( $parcel['packet_id'] ?? '', get_locale() ) ); ?>"><?php esc_html_e( 'See where in parcel tracking', 'pickup-reminder-for-packeta' ); ?></a>
+			<?php endif; ?>
 			<?php echo esc_html( $parcel['point_name'] ?? '' ); ?>
 			<?php if ( $pickrefo_address && false === strpos( (string) ( $parcel['point_name'] ?? '' ), (string) ( $parcel['point_street'] ?? '' ) ) ) : ?>
 				<br><?php echo esc_html( $pickrefo_address ); ?>

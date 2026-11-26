@@ -309,3 +309,9 @@ msgstr "Zaplatíte pri prevzatí"
 #: templates/emails/plain/pickrefo-pickup-reminder.php:33
 msgid "Parcel number"
 msgstr "Číslo zásielky"
+
+msgid "The courier stored the parcel at a pickup point near your address."
+msgstr "Kuriér zásielku uložil na výdajnom mieste blízko vašej adresy."
+
+msgid "See where in parcel tracking"
+msgstr "Kde presne, uvidíte v sledovaní zásielky"
