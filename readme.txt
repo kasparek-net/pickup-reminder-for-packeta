@@ -4,7 +4,7 @@ Tags: packeta, zasilkovna, woocommerce, cash on delivery, reminder
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,9 @@ Once per storage date. Only if the storage at the pickup point is extended does 
 3. The reminder e-mail in the store's e-mail design.
 
 == Changelog ==
+
+= 1.0.4 =
+* Home deliveries the courier left at a pickup point: the reminder links to parcel tracking instead of an empty pickup point.
 
 = 1.0.3 =
 * Unique pickrefo prefix for all classes, constants, options, hooks and meta keys.

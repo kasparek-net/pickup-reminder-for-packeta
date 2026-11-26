@@ -3,7 +3,7 @@
  * Plugin Name: Pickup Reminder for Packeta
  * Plugin URI: https://github.com/kasparek-net/pickup-reminder-for-packeta
  * Description: E-mails customers before the last day their Packeta (Zásilkovna) parcel can be picked up, so fewer cash-on-delivery parcels come back. Uses the parcel status and storage date synced by the official Packeta plugin.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce, packeta
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PICKREFO_VERSION', '1.0.3' );
+define( 'PICKREFO_VERSION', '1.0.4' );
 define( 'PICKREFO_PLUGIN_FILE', __FILE__ );
 define( 'PICKREFO_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
 
